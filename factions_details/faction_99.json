@@ -4,6 +4,28 @@
   "code": "FRA_99_",
   "members": [
     {
+      "id": 21623,
+      "canton": "VD",
+      "cantonName": "Ouest lausannois",
+      "council": "N",
+      "faction": "Fraktionslos",
+      "factionName": "Fraktionslos",
+      "firstName": "Michaël",
+      "lastName": "Buffat",
+      "number": 3062,
+      "party": "SVP",
+      "partyName": "Schweizerische Volkspartei",
+      "active": true,
+      "startDate": "2026-11-30",
+      "endDate": null,
+      "code": null,
+      "gender": "m",
+      "officialDenomination": null,
+      "salutationLetter": null,
+      "salutationTitle": null,
+      "factionFunction": 1
+    },
+    {
       "id": 22102,
       "canton": "BE",
       "cantonName": "Bern",
