@@ -36667,7 +36667,7 @@
       "number": 3070,
       "party": "FDP-Liberale",
       "partyName": "FDP.Die Liberalen",
-      "active": false,
+      "active": true,
       "startDate": "2023-12-04",
       "endDate": "2027-02-28",
       "code": null,
