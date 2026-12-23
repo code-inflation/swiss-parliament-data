@@ -4,6 +4,28 @@
   "code": "FRA_1_",
   "members": [
     {
+      "id": 29894,
+      "canton": "SG",
+      "cantonName": "St. Gallen",
+      "council": null,
+      "faction": "RL",
+      "factionName": "FDP-Liberale Fraktion",
+      "firstName": "Andrea",
+      "lastName": "Abderhalden",
+      "number": 18138,
+      "party": "FDP-Liberale",
+      "partyName": "FDP.Die Liberalen",
+      "active": false,
+      "startDate": "2027-03-01",
+      "endDate": null,
+      "code": null,
+      "gender": null,
+      "officialDenomination": null,
+      "salutationLetter": null,
+      "salutationTitle": null,
+      "factionFunction": 1
+    },
+    {
       "id": 28316,
       "canton": "AG",
       "cantonName": "Aargau",
