@@ -4,6 +4,28 @@
   "code": "FRA_3_",
   "members": [
     {
+      "id": 29865,
+      "canton": "FR",
+      "cantonName": "Freiburg",
+      "council": null,
+      "faction": "M-E",
+      "factionName": "Die Mitte-Fraktion. Die Mitte. EVP.",
+      "firstName": "Dominique",
+      "lastName": "Zamofing",
+      "number": 18134,
+      "party": "M-E",
+      "partyName": "Die Mitte",
+      "active": false,
+      "startDate": "2027-03-01",
+      "endDate": null,
+      "code": null,
+      "gender": null,
+      "officialDenomination": null,
+      "salutationLetter": null,
+      "salutationTitle": null,
+      "factionFunction": 1
+    },
+    {
       "id": 17013,
       "canton": "SO",
       "cantonName": "Solothurn",
