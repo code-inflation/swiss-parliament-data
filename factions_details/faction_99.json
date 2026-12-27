@@ -5,7 +5,7 @@
   "members": [
     {
       "id": 21623,
-      "canton": "VD",
+      "canton": null,
       "cantonName": "Ouest lausannois",
       "council": "N",
       "faction": "Fraktionslos",
@@ -1193,7 +1193,7 @@
     },
     {
       "id": 8102,
-      "canton": "BS",
+      "canton": null,
       "cantonName": "Grossbasel Ost",
       "council": null,
       "faction": "Fraktionslos",
