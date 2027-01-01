@@ -27427,7 +27427,7 @@
       "number": 3176,
       "party": "M-E",
       "partyName": "Die Mitte",
-      "active": true,
+      "active": false,
       "startDate": "2023-12-04",
       "endDate": "2026-12-31",
       "code": null,
